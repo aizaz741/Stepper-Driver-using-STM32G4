@@ -1,7 +1,5 @@
 # LTspice Simulation
 
-## Goal
-
 To simulate:
 - 24 Volts input protection circuit
 - 3.3 Volts buck regulator
@@ -34,7 +32,7 @@ A P-MOSFET does not turn ON when Vgs is positive. Therefore Q1 stays OFF and blo
 
 The plot below depicts the behavior of P-MOSFET using normal and reverse polarities:
 
-<img src="images/1-polarity-plot.png" alt="Plot of reverse polarity" width="1800">
+<img src="images/1-polarity-plot.png" alt="Plot of reverse polarity" width="2000">
 
 ### Transient clamp
 
@@ -48,11 +46,11 @@ C1 is a bulk input capacitor of 100µF that acts as a small energy tank. Its smo
 
 The input voltage source is configured as Pulse:
 
-<img src="images/3-vin-config.png" alt="Vin Conifguration" width="500">
+<img src="images/3-vin-config.png" alt="Vin Conifguration" width="700">
 
 The output of TVS diode is plotted below:
 
-<img src="images/4-tvs-plot.png" alt="TVS plot" width="1800">
+<img src="images/4-tvs-plot.png" alt="TVS plot" width="2000">
 
 - 0 ms – 1 ms (Normal Operation): The circuit sits steady at your 24V operating voltage while the TVS diode stays completely off.
 - 1 ms – 1.5 ms (Capacitor Charging): When the 40V pulse hits, C1 (100 µF) charges up through 10 Ω resistance at input.
@@ -65,11 +63,11 @@ The LT8609A is a synchronous monolithic step-down switching regulator manufactur
 
 The schematics for fixed 3.3 Volts output is depicted below:
 
-<img src="images/5-buck-regulator-sch.png" alt="Schematics for LT8609A" width="500">
+<img src="images/5-buck-regulator-sch.png" alt="Schematics for LT8609A" width="700">
 
 The output response is plotted below in three different zoomed scales:
 
-<img src="images/6-vout-plot.png" alt="Plot for LT8609A" width="1800">
+<img src="images/6-vout-plot.png" alt="Plot for LT8609A" width="2000">
 
 The result matches the datasheet.
 - **The 4 ms is the soft-start time C6 sets.** From the datasheet’s 2 μA pull-up current, 10 nF gives about 10 nF × 0.782 V/ 2 μA ≈ 3.9 ms, which is what the plot shows. The linear ramp is the output tracking the TR/SS pin, as the datasheet describes.
