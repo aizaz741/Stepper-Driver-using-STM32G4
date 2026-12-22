@@ -59,7 +59,7 @@ The output of TVS diode is plotted below:
 
 ## Test 2 - 3.3 Volts buck regulator
 
-The LT8609A is a synchronous monolithic step-down switching regulator manufactured by Analog Devices. IT can deliver 3A of continuous current with wide Input Voltage Range: 3.0V to 42V. The datasheet can be fetched from ![Analog Devices LT8609A](https://www.analog.com/media/en/technical-documentation/data-sheets/lt8609-8609a-8609b.pdf)
+The LT8609A is a synchronous monolithic step-down switching regulator manufactured by Analog Devices. IT can deliver 3A of continuous current with wide Input Voltage Range: 3.0V to 42V. The datasheet can be fetched from [Analog Devices LT8609A](https://www.analog.com/media/en/technical-documentation/data-sheets/lt8609-8609a-8609b.pdf)
 
 The schematics for fixed 3.3 Volts output is depicted below:
 
