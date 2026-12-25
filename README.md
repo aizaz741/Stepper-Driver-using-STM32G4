@@ -11,8 +11,8 @@ Altium Designer 23 23.1.1.15, LTspice 24.1.5.0
 | Step | Content | Doc |
 |------|---------|-----|
 | 1 | LTspice simulation | [Simulation](Simulation/) |
-| 2 | Altium schematics | In progress |
-| 3 | Altium PCB layout | Planned |
+| 2 | Altium schematics | [Schematics](Schematics/) |
+| 3 | Altium PCB layout | In progress |
 
 ## Design goals
 
@@ -25,6 +25,10 @@ Altium Designer 23 23.1.1.15, LTspice 24.1.5.0
 ## Step 1 Scope: Simulation
 
 LTspice simulations of the power-input with input protection and regulator circuits. Files are in [`Simulation/`](Simulation/).
+
+## Step 2 Scope: Schematics
+
+Altium Designer schematics covering input protection and the 3.3 V buck regulator, the STM32G431 microcontroller with SWD, and the L6474 motor driver with a TLE5012B angle sensor. The PDF is in [`Schematics/`](Schematics/).
 
 ## References
 
