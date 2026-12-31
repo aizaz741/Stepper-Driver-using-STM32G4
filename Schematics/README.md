@@ -3,6 +3,6 @@
 * **[Download Full Schematics (PDF)](./Schematics-Altium.pdf)**
 
 ## Compilation & ERC Verification
-Running Electrical Rules Check (ERC), validates the schematic project compiles successfully with zero errors or warnings in Altium Designer:
+Running the Electrical Rule Check (ERC) validates that the schematic project compiles successfully with zero errors or warnings in Altium Designer:
 
 ![Schematic Compilation Success](./ERC-compile-success.png)
