@@ -2,13 +2,9 @@
 
 A 50 × 50 mm, 4-layer stepper driver board with magnetic angle sensing, designed in Altium Designer to mount behind a NEMA 17 motor.
 
-![Top 3D view](Layout_images/3D-1.png)
-
-![Bottom 3D view](Layout_images/3D-2.png)
-
-<img align="left" src="Layout_images/3D-1.png">
-
-<img align="right" src="Layout_images/3D-2.png">
+| Top 3D view | Bottom 3D view |
+|---|---|
+| ![Top 3D view](Layout_images/3D-1.png) | ![Bottom 3D view](Layout_images/3D-2.png) |
 
 ## Stackup
 
