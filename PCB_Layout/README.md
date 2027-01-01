@@ -31,7 +31,7 @@ A 50 × 50 mm, 4-layer stepper driver board with magnetic angle sensing, designe
 | Vias (hole / diameter) | 0.3 / 0.6 mm signal, 0.4 / 0.8 mm power |
 | Solder mask expansion / minimum sliver | 0.05 mm / 0.1 mm (green mask) |
 
-Full report: [DRC report](Design_Rule_Verification-Report.pdf)
+Download DRC report: [Design Rule Verification Report (PDF)](Design_Rule_Verification-Report.pdf)
 
 ## Layout decisions
 
