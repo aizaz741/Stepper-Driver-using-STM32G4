@@ -29,11 +29,13 @@ LTspice simulations of the power-input with input protection and regulator circu
 ## Step 2 Scope: Schematics
 
 Altium Designer schematics covering input protection and the 3.3 V buck regulator, the STM32G431 microcontroller with SWD, and the L6474 motor driver with a TLE5012B angle sensor.
+
 The schematic sheets (PDF) and ERC Verficiation are in [`Schematics/`](Schematics/).
 
 ## Step 3 Scope: PCB Layout
 
 A 50 × 50 mm, 4-layer board (signal, ground, split power, signal) that mounts behind a NEMA 17 motor, with input and ESD protection, buck, microcontroller and motor driver placed and routed.
+
 Layer images, 3D views, design rules, known limitations and the DRC report are in [`PCB_Layout/`](PCB_Layout/).
 
 ## References
